@@ -1,0 +1,52 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Keil MDK
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+*.scvd
+JLinkLog.txt
+JLinkSettings.ini
+*.dep
+
+# STM32CubeMX
+*.ioc.bak
+*.mxproject.bak
+.mxproject
+
+# Build outputs
+build/
+output/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+*.axf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+*.so
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Misc
+*.log
+*.tmp
+*.bak
